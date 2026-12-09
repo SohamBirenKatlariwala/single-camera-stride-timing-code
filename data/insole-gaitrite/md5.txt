@@ -1,0 +1,3 @@
+63df62e73e86aba36297309e8bab4420  sensors_map_left.svg
+e9584f8b290e6c80bcc9c74d116f446b  sensors_map_right.svg
+33063fb8b638c87085a157c44fc6eb1c  insole-gaitrite-dataset.zip

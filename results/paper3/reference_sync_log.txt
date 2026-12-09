@@ -1,0 +1,136 @@
+GAITRite contacts relative to clip start (s), using offset_seconds:
+       fc_clip_first  lc_clip_last
+count     664.000000    664.000000
+mean        0.380512      4.833110
+std         0.098549      1.830433
+min         0.081125      2.224750
+25%         0.307750      3.312844
+50%         0.357875      4.063750
+75%         0.444344      6.619625
+max         0.925000     13.207500
+first contact < 0: 0   last contact > clip duration: 0 of 664
+margin after last contact (dur - lc): {'count': 664.0, 'mean': 0.3756983473322115, 'std': 0.09797081641614201, 'min': 0.11958325703938755, '25%': 0.3008021434148149, '50%': 0.3472325622914525, '75%': 0.4527215970446621, 'max': 0.7304587682088215}
+
+median |insole onset - GAITRite FirstContact| (s), by insole side x GAITRite Foot code:
+                         count       25%       50%       75%       max
+insL_vs_foot0_med_abs_s  664.0  0.014126  0.020375  0.027500  0.068750
+insL_vs_foot1_med_abs_s  664.0  0.504422  0.564563  0.810828  1.078188
+insR_vs_foot0_med_abs_s  664.0  0.504219  0.560531  0.816875  1.040750
+insR_vs_foot1_med_abs_s  664.0  0.012250  0.018625  0.024781  0.106125
+n intervals == n Foot0 (L)? 1.0  nint_R == n Foot1? 1.0
+clips with insole/GAITRite onset mismatch > 0.1 s: 1
+    participant condition  trial     off_L    off_R  insL_vs_foot0_med_abs_s  insR_vs_foot1_med_abs_s
+555         P20        NP      8 -2.953125 -2.96875                 0.009562                 0.106125
+|off_L - off_R| > 0.1 s: 1
+big offsets (< -30 s):
+    participant condition  trial       off_L  fc_clip_first
+0            P1        FP      1  -31.718750       0.331249
+12           P1        NP      1  -88.046875       0.298126
+42           P2        NP      1 -110.984375       0.316628
+92           P4        FP      1  -38.843750       0.334251
+112          P4        SP      1  -38.687500       0.412498
+122          P5        FP      1  -36.906250       0.310749
+132          P5        NP      1  -30.625000       0.420000
+142          P5        SP      1  -77.734375       0.532623
+203          P7        SP      1  -43.156250       0.488750
+257          P9        NP      1  -40.359375       0.346626
+266          P9        SP      1  -40.859375       0.501625
+316         P11        NP      1  -98.000000       0.339996
+378         P13        NP      1 -135.953125       0.530869
+388         P13        SP      1  -71.468750       0.548248
+408         P14        NP      1 -105.500000       0.278999
+438         P15        NP      1 -234.359375       0.414627
+488         P17        NP      1 -251.515625       0.392380
+518         P19        NP      1  -34.453125       0.346874
+580         P21        NP      1  -65.484375       0.421623
+
+=== GAITRite pooled: 4182 footfall rows, 51 columns
+                       mean       min        50%        max
+ID                 2787.492   614.000   2541.500   5826.000
+Gait_Id             537.790   101.000    517.000   1045.000
+Pt_id                23.764    11.000     23.000     43.000
+Event                 3.762     1.000      4.000     14.000
+Foot                  0.500     0.000      0.000      1.000
+Loc_heel_X          168.796     3.000    169.000    333.000
+Loc_heel_Y           20.283     1.000     20.000     42.000
+X_Beg              8287.703    14.000   7607.000  43425.000
+X_End             12550.725  2064.000  11798.000  47623.000
+Loc_Toe_X           168.828     3.000    168.000    333.000
+Loc_Toe_Y            20.380     1.000     21.000     41.000
+FirstContact          7.971     0.217      4.783    255.480
+FootFlat              8.475     0.622      5.217    255.985
+LastContact           8.850     0.856      5.573    256.191
+Step_length          53.121     0.000     60.960     90.170
+Stride_length        85.681     0.000    113.037    180.358
+Supp_base             7.782     0.000      9.525     26.035
+Step_time             0.572     0.000      0.566      1.344
+Stride_time           0.935     0.000      1.066      2.578
+Swing_time            0.327     0.000      0.394      0.878
+Stance_time           0.608     0.000      0.673      1.895
+Supp_time_Single      0.327     0.000      0.394      0.878
+Supp_time_Double      0.282     0.000      0.289      1.279
+Stride_velocity      68.042     0.000     67.489    201.517
+Xback               157.906     1.000    157.000    321.000
+Xfront              180.667    14.000    180.000    336.000
+Ybottom              16.449     1.000     17.000     38.000
+Ytop                 25.224     3.000     25.000     46.000
+RealFoot              0.000     0.000      0.000      0.000
+PassNo                0.000     0.000      0.000      0.000
+ToeInOut              4.020   -12.000      2.000     26.000
+StepWidth            54.486     0.000     61.908     91.060
+StrideWidth           9.174     0.000     10.794     28.262
+HeelOn                7.975     0.223      4.784    255.480
+HeelOff               8.579     0.584      5.309    256.030
+MidOn                 8.073     0.295      4.862    255.552
+MidOff                8.755     0.756      5.478    256.125
+ToeOn                 8.203     0.445      4.973    255.636
+ToeOff                8.850     0.856      5.573    256.191
+HeelOffOn             0.049    -0.401      0.028      0.522
+DsuppLoad             0.141     0.000      0.145      0.678
+DsuppUnload           0.142     0.000      0.145      0.678
+TestSetId             2.212     1.000      2.000      7.000
+Ft_Length            29.619    15.360     30.480     33.270
+Ft_Width              9.696     2.540      9.810     17.670
+TestPhase             0.000     0.000      0.000      0.000
+Freeze                0.000     0.000      0.000      0.000
+RealFoot values: {0: 4182}  Event per clip starts at 1: None
+Freeze: {0: 4182}  TestPhase: {0: 4182}
+TestSetId x condition:
+condition    FP    NP    SP
+TestSetId                  
+1.0           0  1221     0
+2.0           0     0  1514
+3.0        1131     0     0
+4.0          43     0    73
+5.0          63    64     0
+7.0           0     0    73
+zeros (=not computed) per column, share of rows:
+Foot                0.500
+Step_length         0.159
+Stride_length       0.317
+Supp_base           0.317
+Step_time           0.159
+Stride_time         0.317
+Swing_time          0.317
+Stance_time         0.317
+Supp_time_Single    0.317
+Supp_time_Double    0.317
+Stride_velocity     0.317
+RealFoot            1.000
+PassNo              1.000
+ToeInOut            0.336
+StepWidth           0.159
+StrideWidth         0.317
+HeelOffOn           0.330
+DsuppLoad           0.317
+DsuppUnload         0.317
+TestPhase           1.000
+Freeze              1.000
+heel X diff * 1.27 vs Step_length check (corr not outcome): 0.9946856807007248
+median Step_length / heelXdiff: 1.2699999925566883
+Stride_time - (Swing+Stance) median: 0.07200002670288086
+Stride_velocity vs Stride_length/Stride_time median ratio: 1.0
+StepWidth vs Step_length median ratio: 1.0221436955951249
+StepWidth^2 - Step_length^2 - Supp_base^2 median: 67.79753926506055
+HeelOn == FirstContact share: 0.4667623146819703  ToeOff==LastContact: 0.998804399808704
+LastContact - FirstContact vs Stance_time median diff: 0.0

@@ -1,0 +1,12 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Gait_2_anonymized.mp4: 245 frames (245 in metadata), 1920x1088, meta fps 60.00, detection rate 0.816 -> results\paper3\feasibility\P1_FP_2.npz
+Gait_3_anonymized.mp4: 324 frames (324 in metadata), 1920x1088, meta fps 60.00, detection rate 1.000 -> results\paper3\feasibility\P12_NP_3.npz
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Gait_8_anonymized.mp4: 115 frames (115 in metadata), 1920x1088, meta fps 29.50, detection rate 0.922 -> results\paper3\feasibility\P17_FP_8.npz
+Gait_4_anonymized.mp4: 434 frames (434 in metadata), 1920x1088, meta fps 60.00, detection rate 0.959 -> results\paper3\feasibility\P5_SP_4.npz
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Gait_5_anonymized.mp4: 135 frames (135 in metadata), 1920x1088, meta fps 30.00, detection rate 1.000 -> results\paper3\feasibility\P23_NP_5.npz
+Gait_3_anonymized.mp4: 252 frames (252 in metadata), 1920x1088, meta fps 29.58, detection rate 1.000 -> results\paper3\feasibility\P9_SP_3.npz
